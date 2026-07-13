@@ -1,0 +1,151 @@
+body {
+    /* background-color: rgb(245, 173, 6); */
+    background: linear-gradient(to right, #f77801, #f7e700);
+
+}
+
+
+
+#head{
+    background: linear-gradient(to right, #1f4060, #258cd5);
+    text-align: center;
+    color: white;
+    padding: 20px;
+    text-decoration: underline solid ;
+}
+
+#h1{
+    font-size :55px;
+    text-decoration:underline solid ;
+}
+
+#links  {
+    background: linear-gradient(to right, #1f4060, #258cd5);
+    display: flex;
+    flex-direction: row;       /* Forces the items to stay side-by-side */
+    justify-content: center;   /* Centers the entire group horizontally */
+    align-items: center;       /* Centers them vertically */
+    gap:80px;
+    padding:15px ;
+    margin-bottom: 20px;
+    height: auto;
+    
+
+}
+
+#links a {
+    
+    color: whitesmoke;
+    font-size: 20px;
+
+    
+    font-weight: bold;
+
+}
+
+.subhead{
+    color: rgb(252, 107, 11);
+    font-family:Georgia, 'Times New Roman', Times, serif  ;
+    font-style:oblique ;
+    
+
+}
+
+#about{
+    background-color: white;
+    
+    border-radius: 9px;
+   padding-left: 19px;
+   padding-top: 15px;
+   padding-bottom: 25px;
+   margin-bottom: 20px;
+}
+
+.img{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    border-style:inset;
+    border-color: rgb(0, 0, 0);
+    border-radius: 50px;
+    border-width:thick;
+    
+
+}
+
+
+#projects{
+    background-color: white;
+    border-radius: 9px;
+   padding-left: 19px;
+   padding-top: 15px;
+   padding-bottom: 25px;
+   margin-bottom: 20px;
+}
+
+
+.para{
+    padding-bottom: 15px ;
+}
+
+
+.image{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    border-style:inset;
+    border-color: rgb(0, 0, 0);
+    border-width:thick;
+
+}
+
+
+#experience{
+      background-color: white;
+    border-radius: 9px;
+   padding-left: 19px;
+   padding-top: 15px;
+   padding-bottom: 25px;
+   margin-bottom: 20px;
+
+}
+
+
+#skill{
+    background-color: white;
+    border-radius: 9px;
+   padding-left: 19px;
+   padding-top: 15px;
+   padding-bottom: 25px;
+    margin-bottom: 20px;
+
+
+
+}
+
+
+
+#achievements{
+      background-color: white;
+    border-radius: 9px;
+   padding-left: 19px;
+   padding-top: 15px;
+   padding-bottom: 17px;
+    margin-bottom: 20px;
+   
+
+}
+
+
+
+#contact{
+    background-color: white;
+    border-radius: 9px;
+   padding-left: 19px;
+   padding-top: 15px;
+   padding-bottom: 17px;
+
+}
+
+
+
